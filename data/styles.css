@@ -1,0 +1,37 @@
+.stApp {
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #ffffff;
+    border-right: 1px solid #e2e8f0;
+}
+
+[data-testid="stVerticalBlock"] > [style*="flex-direction: column"] > [data-testid="stVerticalBlock"] {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.75rem;
+    background: #ffffff;
+}
+
+div[data-testid="metric-container"] {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.8rem;
+    background: #ffffff;
+}
+
+.stButton > button {
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #0f172a;
+    font-weight: 500;
+}
+
+.stButton > button:hover {
+    border-color: #94a3b8;
+    background: #f8fafc;
+}
